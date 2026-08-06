@@ -27,7 +27,7 @@ A simple memory card flip game built with JavaFX and Maven. Players flip cards t
 ## How to Run
 
 1. Clone the repository:  
-   `git clone `
+   `git clone https://github.com/Shafia323/Memory_Flip_Game.git`
 
 2. Open in IntelliJ IDEA.
 
