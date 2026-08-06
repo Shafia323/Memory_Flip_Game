@@ -1,6 +1,6 @@
 # Memory Card Flip Game
-![GitHub repo size](https://img.shields.io/github/repo-size/Rabsa-110/memory-flip-game)
-![Last Commit](https://img.shields.io/github/last-commit/Rabsa-110/memory-flip-game)
+![GitHub repo size](https://img.shields.io/github/repo-size/Shafia323/Memory_Flip_Game)
+![Last Commit](https://img.shields.io/github/last-commit/Shafia323/Memory_Flip_Game)
 
 A simple memory card flip game built with JavaFX and Maven. Players flip cards to find matching pairs before time runs out.
 
@@ -27,7 +27,7 @@ A simple memory card flip game built with JavaFX and Maven. Players flip cards t
 ## How to Run
 
 1. Clone the repository:  
-   `git clone https://github.com/Rabsa-110/memory-flip-game.git`
+   `git clone `
 
 2. Open in IntelliJ IDEA.
 
@@ -89,4 +89,4 @@ A simple memory card flip game built with JavaFX and Maven. Players flip cards t
 - Inspired by classic memory card games.
 
 ## Contact
-Email: tariqrabsa@gmail.com
+Email: msshafia2010@gmail.com
